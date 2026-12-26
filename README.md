@@ -9,9 +9,9 @@ Actively seeking a **Cybersecurity Internship in Europe (EU / Schengen)** starti
 - **Development & Data:** Java (OOP, JEE, JavaFX), Python, C, MySQL
 
 ### Key Academic Projects
-- **Enterprise Network & Security Labs** *(Cisco Packet Tracer, Wireshark)* — Multi-VLAN enterprise topology, Inter-VLAN routing, NAT, and ACL filtering.
+- **[Enterprise Network & Security Labs](https://github.com/hichamahsaini3-cyber/enterprise-network-security-labs)** *(Cisco Packet Tracer, Wireshark)* — Multi-VLAN enterprise topology, Inter-VLAN routing, static routing, NAT, and ACL filtering.
+- **[AssurCY2000 – Secure Insurance Web App](https://github.com/hichamahsaini3-cyber/assurcy2000-secure-jee-app)** *(Java 21, Jakarta EE, MySQL, Docker)* — 5-student web platform featuring CSRF/Auth/RBAC filter chains, BCrypt hashing, and session hardening (contributed to `DbConfig`, `web.xml` startup lifecycle, and backend SQL/payments).
 - **CYT-VX8 – Virtual Processor** *(Logisim Evolution, Python)* — 3-stage pipelined CPU with custom Python assembler.
-- **[Wildfire Propagation Simulator](https://github.com/hichamahsaini3-cyber/wildfire-propagation-simulator)** *(Java, JavaFX)* — Configurable terrain/weather wildfire simulator with save/load and checkpointing.
 
 ### Contact & Availability
 - **Availability:** March 8, 2027 (20+ weeks) • EU Citizen (no visa required) • CY Tech *Convention de stage*
